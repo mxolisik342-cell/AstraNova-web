@@ -1,0 +1,268 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #050b18;
+    color: white;
+    text-align: center;
+}
+
+header {
+    background: linear-gradient(90deg, #0b1f4d, #00142e);
+    padding: 40px 20px;
+}
+
+h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+    color: #4fc3ff;
+}
+
+p {
+    font-size: 22px;
+    color: #d9d9d9;
+}
+
+.hero {
+    padding: 80px 20px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 30px;
+    background: #0077ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.button:hover {
+    background: #005fcc;
+}
+nav {
+    margin-top: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #4fc3ff;
+}
+
+.fleet {
+    padding: 60px 20px;
+}
+
+.card {
+    background: #0b1f4d;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 500px;
+    box-shadow: 0 0 15px rgba(79,195,255,0.2);
+}
+
+.card h3 {
+    color: #4fc3ff;
+}nav {
+    margin-top: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #4fc3ff;
+}
+
+.fleet {
+    padding: 60px 20px;
+}
+
+.card {
+    background: #0b1f4d;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 500px;
+    box-shadow: 0 0 15px rgba(79,195,255,0.2);
+}
+
+.card h3 {
+    color: #4fc3ff;
+}
+.stats {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.stats h2 {
+    color: #4fc3ff;
+    margin-bottom: 30px;
+}
+
+.stats-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.stat-card {
+    background: #0b1f4d;
+    width: 180px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(79,195,255,0.25);
+}
+
+.stat-card h3 {
+    font-size: 2.5rem;
+    color: #4fc3ff;
+    margin-bottom: 10px;
+}
+
+.stat-card p {
+    color: white;
+}
+.latest-mission{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.latest-mission h2{
+    color:#4fc3ff;
+    margin-bottom:30px;
+}
+
+.mission-card{
+    max-width:700px;
+    margin:auto;
+    background:#0b1f4d;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0 0 25px rgba(79,195,255,.25);
+    text-align:left;
+}
+
+.mission-card h3{
+    color:#4fc3ff;
+    text-align:center;
+}
+
+.mission-card p{
+    line-height:1.7;
+}
+
+.mission-card ul{
+    margin-top:20px;
+    line-height:2;
+}
+
+.mission-status{
+    margin-top:25px;
+    background:#1d7cff;
+    color:white;
+    font-weight:bold;
+    text-align:center;
+    padding:15px;
+    border-radius:10px;
+    letter-spacing:2px;
+}
+.logo{
+    width:60px;
+    height:auto;
+    vertical-align:middle;
+    margin-right:12px;
+}
+.history{
+    max-width:900px;
+    margin:auto;
+    padding:60px 20px;
+}
+
+.history h2{
+    text-align:center;
+    color:#4db8ff;
+    margin-bottom:40px;
+}
+
+.card{
+    background:#12295d;
+    padding:25px;
+    margin-bottom:25px;
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(0,170,255,.2);
+}
+
+.card h3{
+    color:#4db8ff;
+    margin-bottom:15px;
+}
+
+.card p{
+    line-height:1.7;
+}
+.news{
+padding:80px 20px;
+text-align:center;
+background:#08101f;
+}
+
+.news h2{
+font-size:40px;
+color:#58b7ff;
+margin-bottom:40px;
+}
+
+.news-card{
+background:#15285c;
+max-width:700px;
+margin:25px auto;
+padding:30px;
+border-radius:20px;
+box-shadow:0 0 25px rgba(0,150,255,.35);
+}
+
+.news-card h3{
+color:#58b7ff;
+margin-bottom:15px;
+}
+
+.news-card p{
+font-size:20px;
+line-height:1.6;
+color:white;
+}
+footer{
+background:#050b16;
+padding:50px 20px;
+text-align:center;
+margin-top:60px;
+}
+
+footer h2{
+color:#4fc3ff;
+margin-bottom:10px;
+}
+
+footer p{
+color:white;
+margin:10px 0;
+}
+
+footer hr{
+width:80%;
+margin:25px auto;
+border:1px solid #1c3f8c;
+}
